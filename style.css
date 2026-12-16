@@ -174,3 +174,9 @@ footer a {color:#cbd5e1}
 .intro a {color:var(--teal)}
 .intro a:hover {text-decoration:underline}
 .role {max-width:95%}
+@media (min-width:1024px) and (max-height:760px) {
+  nav {margin-top:18px}
+  nav a {padding:7px 0}
+  header {padding:4vh 0}
+  .social {margin-top:12px}
+}
