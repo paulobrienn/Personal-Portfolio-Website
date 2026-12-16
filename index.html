@@ -1,202 +1,76 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Paul O'Brien | Computer Science</title>
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paul O’Brien — Computer Science & Web Design</title>
+  <meta name="description" content="Paul O’Brien’s software projects, web design experience and education at SUNY Oswego.">
+  <link rel="stylesheet" href="style.css">
 </head>
-
-<body>
-  <div class="container">
-
-    <!-- HERO -->
-    <header class="hero">
-      <div class="hero-inner">
-
-        <div class="hero-left">
-          <h1>Paul O’Brien</h1>
-          <p class="tagline">Computer Science Major · Software Engineering Focus</p>
-          <p class="meta">
-            Oswego, NY ·
-            <a href="https://www.linkedin.com/in/paul-obrien4" target="_blank">LinkedIn</a>
-          </p>
-        </div>
-
-        <div class="hero-right">
-          <div class="photo-frame">
-            <img src="face.png" alt="Paul O’Brien">
-          </div>
-        </div>
-
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="up" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+  <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+</svg>
+<header><div class="wrap bar">
+  <a class="logo" href="#top" aria-label="Paul O’Brien home">PO<span>.</span></a>
+  <nav aria-label="Main"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+  <a class="button outline" href="Paul-OBrien-Resume.pdf" download>Résumé <svg aria-hidden="true"><use href="#download"/></svg></a>
+</div></header>
+<main class="wrap">
+  <div class="hero">
+    <div>
+      <div class="label"><i></i> Oswego, NY</div>
+      <h1>Paul <em>O’Brien</em></h1>
+      <p>I’m a computer science student at SUNY Oswego. I design accessible websites and build software for the communities I’m part of.</p>
+      <div class="actions">
+        <a class="button" href="#projects">View projects <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a>
+        <a class="textlink" href="mailto:pobrien04@oswego.edu">Get in touch <svg aria-hidden="true"><use href="#up"/></svg></a>
       </div>
-    </header>
-
-    <!-- SUMMARY -->
-    <section class="card">
-      <h2>Professional Summary</h2>
-      <p>
-        Computer Science student at SUNY Oswego with a strong interest in software engineering.
-        Experienced in programming, networking, and troubleshooting through coursework,
-        personal projects, and hands-on work. Known for reliability, consistency, and a
-        strong work ethic demonstrated through continuous employment since age 16.
-      </p>
-    </section>
-
-    <!-- MAIN GRID -->
-    <div class="grid">
-
-      <!-- LEFT COLUMN -->
-      <div>
-
-        <!-- PROJECTS -->
-        <section class="card">
-          <h2>Projects</h2>
-
-          <div class="item">
-            <h3>Sigma Gamma Mobile App</h3>
-            <span>Dart · Flutter · Android Studio · VS Code</span>
-            <ul>
-              <li>Designed and developed a responsive, user-focused interface.</li>
-              <li>Built a lineage tree visualizing fraternity relationships.</li>
-              <li>Implemented a role-based events hub.</li>
-              <li>Integrated backend services hosted on an alumni-managed server.</li>
-            </ul>
-          </div>
-
-          <div class="item">
-            <h3>Terminal-Based Video Game</h3>
-            <span>C · Vim · Unix</span>
-            <ul>
-              <li>Implemented locked-room escape mechanics with inventory systems.</li>
-              <li>Designed strategic guard encounters.</li>
-              <li>Developed dynamic NPC follower behavior.</li>
-            </ul>
-          </div>
-
-          <div class="item">
-            <h3>Wikipedia Recommendation & Graph Analysis</h3>
-            <span>Java · Python · JSoup</span>
-            <ul>
-              <li>Built a similarity-based recommendation system.</li>
-              <li>Crawled and analyzed 400+ Wikipedia pages.</li>
-              <li>Applied graph traversal and shortest-path algorithms.</li>
-            </ul>
-          </div>
-
-          <div class="item">
-            <h3>Boolean Decision Tree Learning</h3>
-            <span>Python</span>
-            <ul>
-              <li>Implemented entropy and information-gain calculations.</li>
-              <li>Developed recursive decision tree logic.</li>
-            </ul>
-          </div>
-        </section>
-
-        <!-- EXPERIENCE -->
-        <section class="card">
-          <h2>Professional Experience</h2>
-
-          <div class="item">
-            <h3>Server</h3>
-            <span>Bishop Commons Enriched Living · Part-time</span><br>
-            <span>Oswego, NY | Jan 2025 – Present</span>
-            <ul>
-              <li>Provide attentive dining service in an enriched living environment.</li>
-              <li>Maintain high standards of professionalism and efficiency.</li>
-              <li>Collaborate with staff to ensure smooth meal service.</li>
-            </ul>
-          </div>
-
-          <div class="item">
-            <h3>Business Owner</h3>
-            <span>O’Brien’s Pressure Washing · Seasonal</span><br>
-            <span>2023 & 2024 – Present</span>
-            <ul>
-              <li>Founded and operated a seasonal residential service business.</li>
-              <li>Handled sales, customer outreach, and marketing.</li>
-              <li>Managed scheduling, service execution, and client satisfaction.</li>
-            </ul>
-          </div>
-
-          <div class="item">
-            <h3>Salesperson</h3>
-            <span>Safe Haven · Part-time</span><br>
-            <span>Newburgh, NY | Jul 2023 – Aug 2023</span>
-            <ul>
-              <li>Conducted door-to-door sales for home security systems.</li>
-              <li>Delivered multiple sales pitches to diverse customers.</li>
-              <li>Maintained persistence in a high-rejection environment.</li>
-            </ul>
-          </div>
-
-          <div class="item">
-            <h3>Crew Member</h3>
-            <span>Bubbakoo’s Burritos · Part-time</span><br>
-            <span>Vails Gate, NY | Oct 2020 – Jul 2023</span>
-            <ul>
-              <li>Worked efficiently in a high-volume environment.</li>
-              <li>Balanced food preparation with customer service.</li>
-              <li>Collaborated with team members to maintain operations.</li>
-            </ul>
-          </div>
-
-          <div class="item">
-            <h3>CyberPatriot Team Member</h3>
-            <span>Orange-Ulster BOCES</span><br>
-            <span>2020 – 2022</span>
-            <ul>
-              <li>Competed in international cybersecurity competitions.</li>
-              <li>Worked with virtual machines and network security concepts.</li>
-              <li>Applied defensive security techniques.</li>
-            </ul>
-          </div>
-
-        </section>
-      </div>
-
-      <!-- RIGHT COLUMN -->
-      <aside>
-
-        <section class="card">
-          <h2>Skills</h2>
-          <ul class="skills">
-            <li>Java</li>
-            <li>C</li>
-            <li>Python</li>
-            <li>Clojure</li>
-            <li>Scala</li>
-            <li>Dart</li>
-            <li>HTML</li>
-            <li>JSON</li>
-            <li>Cyber Security</li>
-            <li>Networking</li>
-            <li>Troubleshooting</li>
-            <li>Communication</li>
-            <li>Sales</li>
-          </ul>
-        </section>
-
-        <section class="card">
-          <h2>Education & Organizations</h2>
-          <p><strong>SUNY Oswego</strong><br>B.S. Computer Science (2022 – Present)</p>
-          <p>President (Fall 2025), Sigma Gamma Fraternity</p>
-          <p>Computer Science Association</p>
-
-          <p><strong>BOCES</strong><br>Diploma — Computer Networking & Cyber Security</p>
-          <p>CyberPatriot Team Member</p>
-
-          <p><strong>Washingtonville Senior High School</strong><br>High School Diploma</p>
-        </section>
-
-      </aside>
     </div>
-
-    <footer class="footer">
-      © 2025 Paul O’Brien · Built with HTML & CSS
-    </footer>
-
+    <div class="portrait"><img src="face.png" width="800" height="800" alt="Paul O’Brien in a green blazer"></div>
   </div>
-</body>
-</html>
+  <section id="projects">
+    <h2>Selected projects</h2>
+    <div class="grid">
+      <article><div class="art sage">
+        <svg viewBox="0 0 320 160" aria-hidden="true">
+          <path d="M160 46v24M64 102V70h192v32M160 70v32"/>
+          <g id="person"><circle cx="160" cy="32" r="23"/><circle cx="160" cy="26" r="6"/><path d="M148 43a12 11 0 0 1 24 0"/></g>
+          <use href="#person" x="-96" y="89"/><use href="#person" y="89"/><use href="#person" x="96" y="89"/>
+        </svg></div>
+        <div class="copy"><small>Flutter · Dart</small><h3>Sigma Gamma App</h3><p>I built a fraternity family tree and event views that change with each member’s role. An alumni-hosted backend manages member records.</p></div>
+      </article>
+      <article><div class="art peach">
+        <svg viewBox="0 0 320 160" aria-hidden="true">
+          <path d="M104 75h112v65H104zM96 53h128v22H96zM150 53h20v87h-20zM160 53C99 55 112 -19 160 53C208 -19 221 55 160 53Z"/>
+          <path d="M65 48v20m-10-10h20m175 38v26m-13-13h26M235 17v14m-7-7h14"/>
+        </svg></div>
+        <div class="copy"><small>Front-end development · Team project</small><h3>Gift-Giving App</h3><p>I developed the interface for a class-wide gift-giving app and worked with classmates to plan features and review each other’s work.</p></div>
+      </article>
+      <article><div class="art blue">
+        <svg viewBox="0 0 320 160" aria-hidden="true">
+          <rect x="92" y="12" width="136" height="136" rx="18"/><circle cx="160" cy="80" r="55"/>
+          <path id="blade" d="M154 70C130 17 204 32 185 49Q166 61 166 70Z"/>
+          <use href="#blade" transform="rotate(90 160 80)"/><use href="#blade" transform="rotate(180 160 80)"/><use href="#blade" transform="rotate(270 160 80)"/><circle cx="160" cy="80" r="12"/>
+        </svg></div>
+        <div class="copy"><small>Arduino UNO R3 · CSC 473</small><h3>Arduino Fan Controller</h3><p>I automated fan control using live temperature readings, added an LCD and logged data to EEPROM while keeping the sensor responsive.</p></div>
+      </article>
+    </div>
+    <details><summary>Centro Bus Predictor</summary><p>My team combined weather data with the Centro Bus API to predict bus arrival times.</p></details>
+    <details><summary>Wikipedia Connectivity Analysis</summary><p>I crawled over 400 Wikipedia pages, weighted connections by similarity and used graph traversal to visualize the shortest paths between pages.</p></details>
+  </section>
+  <section id="experience"><h2>Experience</h2>
+    <div class="row"><div><h3>SUNY Medical</h3><small>Feb – May 2026 · Syracuse, NY</small></div><div><strong>Web Designer · Student Assistant Intern</strong><p>I reorganized navigation across university subdomains, standardized page layouts and improved accessibility.</p></div></div>
+    <div class="row"><div><h3>O’Brien’s Power Washing</h3><small>Summer 2024 – Present</small></div><div><strong>Owner &amp; Founder</strong><p>I started a residential power washing business that generated over $20,000 in three months. I built the website and manage sales, scheduling, finances and on-site work.</p></div></div>
+  </section>
+  <section id="education"><h2>Education</h2>
+    <div class="row"><div><h3>SUNY Oswego</h3><small>Expected December 2026</small></div><div><strong>B.S. in Computer Science</strong><p>Sig Tau Scholarship recipient and Computer Science Association member. I served as Sigma Gamma president in fall 2025 and new member educator in fall 2026.</p></div></div>
+    <div class="row"><div><h3>BOCES</h3><small>2020 – 2022 · Goshen, NY</small></div><div><strong>Diploma in Computer Networking &amp; Cyber Security</strong><p>Studied networking and cybersecurity and participated in a hackathon.</p></div></div>
+    <div class="row"><h3>Skills &amp; tools</h3><div>Java, C, C++, Python, Clojure, Scala, Dart, HTML, JSON<p>Flutter, VS Code, Android Studio, Google Drive, networking, cybersecurity, troubleshooting, AI and API integration</p></div></div>
+  </section>
+</main>
+<footer id="contact"><div class="wrap"><h2>Get in touch</h2>
+  <div class="actions"><a href="mailto:pobrien04@oswego.edu">pobrien04@oswego.edu</a><a href="tel:+18454761715">845.476.1715</a><a href="https://www.linkedin.com/in/paul-obrien4">LinkedIn ↗</a><a href="https://github.com/paulobrienn">GitHub ↗</a><a href="#top">Back to top ↑</a></div>
+</div></footer>
+</body></html>
