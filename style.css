@@ -170,3 +170,7 @@ footer a {color:#cbd5e1}
   header,main {animation:intro .4s var(--ease) backwards}
   main {animation-delay:60ms}
 }
+.intro {max-width:320px;margin-top:16px;line-height:1.5}
+.intro a {color:var(--teal)}
+.intro a:hover {text-decoration:underline}
+.role {max-width:95%}
