@@ -142,7 +142,7 @@ footer a {color:#cbd5e1}
     background:#0f172ae8;backdrop-filter:blur(10px);
     text-transform:uppercase;letter-spacing:.1em;font-size:14px;color:var(--light);
   }
-  #sigma {scroll-margin-top:84px}
+  #sigma, #escape {scroll-margin-top:84px}
   .thumb {max-width:170px}
 }
 @media(max-width:639px) {
