@@ -117,9 +117,9 @@ footer {max-width:410px}
 footer p {margin-bottom:12px}
 footer a {color:#cbd5e1}
 @media (hover:hover) {
-  article:hover:before {background:#1e293b80;box-shadow:inset 0 1px #94a3b81a,0 8px 22px #02061718}
-  article:hover h3 {color:var(--teal)}
-  article:hover .thumb {border-color:#e2e8f04d}
+  article:not([data-src=""]):hover:before {background:#1e293b80;box-shadow:inset 0 1px #94a3b81a,0 8px 22px #02061718}
+  article:not([data-src=""]):hover h3 {color:var(--teal)}
+  article:not([data-src=""]):hover .thumb {border-color:#e2e8f04d}
 }
 @media(min-width:1024px) and (max-height:880px) {
   img {width:clamp(132px,19vh,158px);height:auto;margin-bottom:18px}
@@ -189,7 +189,7 @@ button {cursor:pointer}
   background:transparent;color:var(--teal);border:0;padding:0;font-weight:600;
 }
 #projects button {font-size:14px;margin-top:14px}
-#projects button::after,#projects h3 a::after {
+#projects button::after,#projects h3 a::after,#projects .demo-link::after {
   content:"";position:absolute;inset:0;z-index:1;border-radius:8px;
 }
 #projects article:focus-within {outline:2px solid var(--teal);outline-offset:6px}
@@ -210,12 +210,6 @@ dialog h2 {
 }
 .note {font-size:14px;color:#afbed1;margin:10px 0 20px}
 .stage video {display:block;max-height:65dvh;width:100%;aspect-ratio:9/16;background:#071121;border-radius:12px}
-.stage label {display:block;color:#cbd5e1;font-size:14px;margin:14px 0}
-.stage select,.stage input {display:block;width:100%;margin-top:6px;accent-color:var(--teal)}
-.stage select,.stage button {background:#1e324f;border:1px solid #415977;border-radius:9px;padding:9px 12px}
-.stage button {margin:12px 6px 0 0;font-size:14px}
-.stage button:hover,dialog form button:hover {background:#304a69}
-.stage output {display:block;white-space:pre-line;background:#0d192d;padding:18px;border-radius:12px;color:#99f6e4;font-size:15px}
 @media(prefers-reduced-motion:no-preference) {
   dialog[open] {animation:intro .2s var(--ease)}
 }
@@ -236,4 +230,17 @@ header img {border-color:#457384;box-shadow:0 0 0 5px #1d647520}
 }
 @media(max-width:1023px) {
   .circuit {mask-image:linear-gradient(90deg,#0004,#0001 12%,#0001 80%,#0006)}
+}
+
+.resume-link {
+  display:inline-flex;align-self:flex-start;align-items:center;gap:10px;
+  color:var(--teal);font-size:17px;font-weight:600;
+  margin:14px 0;padding:6px 0;
+}
+.resume-link:hover,.demo-link:hover {text-decoration:underline;text-underline-offset:4px}
+.demo-link {display:inline-block;color:var(--teal);margin-top:14px;font-size:14px;font-weight:600}
+header .social {margin-top:0}
+@media(max-height:880px) and (min-width:1024px) {
+  .resume-link {margin:5px 0}
+  header nav a {padding-block:4px}
 }
