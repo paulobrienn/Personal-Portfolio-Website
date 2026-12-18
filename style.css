@@ -181,3 +181,41 @@ footer a {color:#cbd5e1}
 }
 
 .thumb.discovery {--shade:#342444;color:#efb5ff}
+
+/* Project previews */
+button,select,input {font:inherit}
+button {cursor:pointer}
+#projects button,dialog button {
+  background:transparent;color:var(--teal);border:0;padding:0;font-weight:600;
+}
+#projects button {font-size:14px;margin-top:14px}
+#projects button::after,#projects h3 a::after {
+  content:"";position:absolute;inset:0;z-index:1;border-radius:8px;
+}
+#projects article:focus-within {outline:2px solid var(--teal);outline-offset:6px}
+#projects article:hover button {text-decoration:underline;text-underline-offset:4px}
+body:has(dialog[open]) {overflow:hidden}
+dialog {
+  width:min(490px,92vw);max-height:92dvh;box-sizing:border-box;border-radius:20px;
+  padding:clamp(18px,4vw,30px);background:#14223a;color:var(--light);
+  border:1px solid #334966;box-shadow:0 28px 90px #02061799;color-scheme:dark;
+}
+dialog::backdrop {background:#020617c9;backdrop-filter:blur(6px)}
+dialog form {float:right;margin-left:10px}
+dialog form button {width:36px;height:36px;font-size:26px;line-height:1;border-radius:50%;background:#203451}
+dialog h2 {
+  position:static;clip-path:none;width:auto;height:auto;overflow:visible;
+  font-size:21px;line-height:1.35;padding:3px 0;margin:0;background:none;
+  text-transform:none;letter-spacing:-.025em;
+}
+.note {font-size:14px;color:#afbed1;margin:10px 0 20px}
+.stage video {display:block;max-height:65dvh;width:100%;aspect-ratio:9/16;background:#071121;border-radius:12px}
+.stage label {display:block;color:#cbd5e1;font-size:14px;margin:14px 0}
+.stage select,.stage input {display:block;width:100%;margin-top:6px;accent-color:var(--teal)}
+.stage select,.stage button {background:#1e324f;border:1px solid #415977;border-radius:9px;padding:9px 12px}
+.stage button {margin:12px 6px 0 0;font-size:14px}
+.stage button:hover,dialog form button:hover {background:#304a69}
+.stage output {display:block;white-space:pre-line;background:#0d192d;padding:18px;border-radius:12px;color:#99f6e4;font-size:15px}
+@media(prefers-reduced-motion:no-preference) {
+  dialog[open] {animation:intro .2s var(--ease)}
+}

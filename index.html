@@ -4,10 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Paul O’Brien | Recent Computer Science Graduate</title>
-  <meta name="description" content="Recent SUNY Oswego computer science graduate open to opportunities in software engineering and video game development. Explore my projects, experience, and résumé.">
+  <meta name="description" content="Recent SUNY Oswego computer science graduate open to opportunities in software engineering and video game development. Explore my projects, experience, and Resume.">
   <link rel="preload" href="inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
   <script defer src="site.js"></script>
+  <script defer src="demos.js"></script>
 </head>
 <body id="top">
 <a class="skip" href="#about">Skip to content</a>
@@ -57,7 +58,7 @@
         <ul><li>Web Development</li><li>Sales</li><li>Operations</li></ul>
       </div>
     </article>
-    <a class="more" href="Paul-OBrien-Resume.pdf?v=20261218">View Full Résumé <span>↗</span></a>
+    <a class="more" href="Paul-OBrien-Resume.pdf?v=20261218">View Full Resume <span>↗</span></a>
   </section>
   <section id="projects">
     <h2>Projects</h2>
@@ -75,7 +76,7 @@
         <ul><li>Next.js</li><li>TypeScript</li><li>Tailwind CSS</li><li>Supabase</li><li>OpenAI API</li><li>Vercel</li></ul>
       </div>
     </article>
-    <article>
+    <article data-demo="sigma">
       <div class="thumb" aria-hidden="true"><svg viewBox="0 0 320 160" aria-hidden="true">
           <path d="M160 46v24M64 102V70h192v32M160 70v32"/>
           <g id="person"><circle cx="160" cy="32" r="23"/><circle cx="160" cy="26" r="6"/><path d="M148 43a12 11 0 0 1 24 0"/></g>
@@ -85,9 +86,10 @@
         <h3 id="sigma">Sigma Gamma App</h3>
         <p>Built a Flutter app where members can trace big brother and little brother connections and read member bios. The events screen shows recruitment events or a calendar based on the user’s role. An alumni-hosted backend manages member records.</p>
         <ul><li>Flutter</li><li>Dart</li><li>API Integration</li></ul>
+        <button type="button" aria-haspopup="dialog" aria-label="Try sample for Sigma Gamma App">Try sample <span aria-hidden="true">↗</span></button>
       </div>
     </article>
-    <article>
+    <article data-demo="gifts">
       <div class="thumb" aria-hidden="true"><svg viewBox="0 0 320 160" aria-hidden="true">
           <path d="M104 75h112v65H104zM96 53h128v22H96zM150 53h20v87h-20zM160 53C99 55 112 -19 160 53C208 -19 221 55 160 53Z"/>
           <path d="M65 48v20m-10-10h20m175 38v26m-13-13h26M235 17v14m-7-7h14"/>
@@ -96,9 +98,10 @@
         <h3>Gift-Giving App</h3>
         <p>Developed the front end of a class-wide gift-giving app over a semester. Worked with classmates to plan features and review one another’s work.</p>
         <ul><li>Front End</li><li>Software Engineering</li></ul>
+        <button type="button" aria-haspopup="dialog" aria-label="Try sample for Gift-Giving App">Try sample <span aria-hidden="true">↗</span></button>
       </div>
     </article>
-    <article>
+    <article data-demo="fan">
       <div class="thumb" aria-hidden="true"><svg viewBox="0 0 320 160" aria-hidden="true">
           <rect x="92" y="12" width="136" height="136" rx="18"/><circle cx="160" cy="80" r="55"/>
           <path id="blade" d="M154 70C130 17 204 32 185 49Q166 61 166 70Z"/>
@@ -108,46 +111,52 @@
         <h3>Arduino Fan Controller</h3>
         <p>Programmed an Arduino UNO R3 to control a fan using live temperature readings. Added an LCD and EEPROM logging, with non-blocking sensor polling.</p>
         <ul><li>Arduino</li><li>EEPROM</li><li>Embedded Systems</li></ul>
+        <button type="button" aria-haspopup="dialog" aria-label="Watch demo · 0:15 for Arduino Fan Controller">Watch demo · 0:15 <span aria-hidden="true">↗</span></button>
       </div>
     </article>
-    <article>
+    <article data-demo="bus">
       <div class="thumb" aria-hidden="true"><svg viewBox="0 0 320 160"><rect x="89" y="18" width="142" height="112" rx="20"/><rect x="101" y="42" width="118" height="52" rx="6"/><path d="M130 30h60M108 130v12h18v-12m68 0v12h18v-12"/><circle cx="114" cy="111" r="7"/><circle cx="206" cy="111" r="7"/></svg></div>
       <div>
         <h3>Centro Bus Predictor</h3>
         <p>Worked with a team to predict bus arrivals by combining local weather data with information from the Centro Bus API.</p>
         <ul><li>Weather Data</li><li>Centro Bus API</li></ul>
+        <button type="button" aria-haspopup="dialog" aria-label="Try sample for Centro Bus Predictor">Try sample <span aria-hidden="true">↗</span></button>
       </div>
     </article>
-    <article>
+    <article data-demo="graph">
       <div class="thumb" aria-hidden="true"><svg viewBox="0 0 320 160"><path d="M65 80 127 29 195 132 255 55 127 29 95 124 195 132 65 80 95 124"/><circle cx="65" cy="80" r="12"/><circle cx="127" cy="29" r="12"/><circle cx="195" cy="132" r="12"/><circle cx="255" cy="55" r="12"/><circle cx="95" cy="124" r="12"/></svg></div>
       <div>
         <h3>Wikipedia Connectivity Analysis</h3>
         <p>Crawled more than 400 Wikipedia pages and weighted the connections by similarity. Used graph traversal to find and visualize the shortest paths between pages.</p>
         <ul><li>Weighted Graphs</li><li>Shortest Paths</li></ul>
+        <button type="button" aria-haspopup="dialog" aria-label="Try sample for Wikipedia Connectivity Analysis">Try sample <span aria-hidden="true">↗</span></button>
       </div>
     </article>
-    <article>
+    <article data-demo="tree">
       <div class="thumb" aria-hidden="true"><svg viewBox="0 0 320 160"><path d="M160 37v22H78v30m82-30h82v30M78 99v15H43v22m35-22h35v22m129-37v15h-35v22m35-22h35v22"/><circle cx="160" cy="28" r="14"/><circle cx="78" cy="89" r="12"/><circle cx="242" cy="89" r="12"/><circle cx="43" cy="136" r="9"/><circle cx="113" cy="136" r="9"/><circle cx="207" cy="136" r="9"/><circle cx="277" cy="136" r="9"/></svg></div>
       <div>
         <h3>Decision Tree Classifier</h3>
         <p>Implemented a Boolean decision tree in Python. The program reads CSV data, ranks possible splits by information gain, and recursively builds a tree to classify new inputs.</p>
         <ul><li>Python</li><li>Machine Learning</li><li>Entropy</li></ul>
+        <button type="button" aria-haspopup="dialog" aria-label="Try sample for Decision Tree Classifier">Try sample <span aria-hidden="true">↗</span></button>
       </div>
     </article>
-    <article>
+    <article data-demo="topics">
       <div class="thumb" aria-hidden="true"><svg viewBox="0 0 320 160"><rect x="66" y="19" width="129" height="122" rx="8"/><path d="M88 46h86M88 69h59M88 92h49M88 115h60"/><circle cx="199" cy="80" r="37"/><path d="m225 106 35 35"/></svg></div>
       <div>
         <h3>Wikipedia Topic Recommender</h3>
         <p>Built an interface that suggests related Wikipedia articles when a reader selects a topic. Used jsoup to extract page text and compared word frequencies to rank articles by similarity.</p>
         <ul><li>jsoup</li><li>Text Processing</li><li>Similarity Metrics</li></ul>
+        <button type="button" aria-haspopup="dialog" aria-label="Try sample for Wikipedia Topic Recommender">Try sample <span aria-hidden="true">↗</span></button>
       </div>
     </article>
-    <article>
+    <article data-demo="escape">
       <div class="thumb" aria-hidden="true"><svg viewBox="0 0 320 160"><rect x="54" y="16" width="212" height="128" rx="12"/><path d="M54 45h212M72 31h7m9 0h7m9 0h7M94 71l27 22-27 22m47 0h58"/></svg></div>
       <div>
         <h3 id="escape">Terminal Escape Game</h3>
         <p>Built a game in C where players collect keys, unlock rooms, and recruit prisoners. Guards and prisoners follow the player between rooms, and a guard encounter resets progress if the guards outnumber the team.</p>
         <ul><li>C</li><li>Terminal</li><li>Game Logic</li></ul>
+        <button type="button" aria-haspopup="dialog" aria-label="Try sample for Terminal Escape Game">Try sample <span aria-hidden="true">↗</span></button>
       </div>
     </article>
   </section>
@@ -215,5 +224,11 @@
   </footer>
 </main>
 </div>
+<dialog id="preview" aria-labelledby="demo-title">
+  <form method="dialog"><button aria-label="Close demo" autofocus>×</button></form>
+  <h2 id="demo-title"></h2>
+  <p class="note"></p>
+  <div class="stage"></div>
+</dialog>
 </body>
 </html>
