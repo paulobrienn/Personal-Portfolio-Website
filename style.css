@@ -200,7 +200,7 @@ dialog {
   padding:clamp(18px,4vw,30px);background:#14223a;color:var(--light);
   border:1px solid #334966;box-shadow:0 28px 90px #02061799;color-scheme:dark;
 }
-dialog::backdrop {background:#020617c9;backdrop-filter:blur(6px)}
+dialog::backdrop {background:#020617e8}
 dialog form {float:right;margin-left:10px}
 dialog form button {width:36px;height:36px;font-size:26px;line-height:1;border-radius:50%;background:#203451}
 dialog h2 {

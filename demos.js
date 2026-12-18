@@ -94,6 +94,22 @@ const samples = {
     room('Two guards block the exit. Recruit help before leaving.');
   }
 };
+// Start buffering on intent, and reuse the same player across openings.
+const fanCard = document.querySelector('[data-demo="fan"]');
+let player;
+function prepareFan() {
+  if (player) return;
+  player = document.createElement('video');
+  player.controls = true;
+  player.muted = true;
+  player.playsInline = true;
+  player.preload = 'auto';
+  player.setAttribute('aria-label', 'Silent Arduino fan demonstration');
+  player.src = 'fan.mp4?v=60fps';
+}
+for (const event of ['pointerenter','focusin','pointerdown']) {
+  fanCard.addEventListener(event, prepareFan, {once:true});
+}
 function showDemo(card) {
   const id = card.dataset.demo;
   title.textContent = card.querySelector('h3').textContent;
@@ -101,11 +117,24 @@ function showDemo(card) {
   note.textContent = 'Interactive example using sample data. The original project runs separately.';
   if (id === 'fan') {
     note.textContent = 'Arduino UNO R3 · Temperature-controlled fan';
-    stage.innerHTML = '<video controls muted playsinline preload="metadata" src="fan.mp4" aria-label="Silent Arduino fan demonstration"></video>';
+    prepareFan();
+    stage.replaceChildren(player);
   } else samples[id]();
   modal.showModal();
+  if (id === 'fan') {
+    document.querySelector('.circuit')?.pauseAnimations?.();
+    player.play().catch(() => { /* Native controls remain available. */ });
+  }
 }
-modal.addEventListener('close', () => {stage.replaceChildren(); stage.oninput = null;});
+modal.addEventListener('close', () => {
+  if (stage.querySelector('video')) {
+    player.pause();
+    player.currentTime = 0;
+    document.querySelector('.circuit')?.unpauseAnimations?.();
+  }
+  stage.replaceChildren();
+  stage.oninput = null;
+});
 modal.addEventListener('click', event => {
   if (event.target === modal) {
     const r = modal.getBoundingClientRect();

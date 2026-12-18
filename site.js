@@ -18,7 +18,7 @@ updateNavigation();
 
 const useSpotlight = matchMedia('(pointer:fine) and (prefers-reduced-motion:no-preference)');
 window.addEventListener('pointermove', event => {
-  if (!useSpotlight.matches) return;
+  if (!useSpotlight.matches || document.querySelector('dialog[open]')) return;
   document.body.style.setProperty('--x', event.clientX + 'px');
   document.body.style.setProperty('--y', event.clientY + 'px');
 });
